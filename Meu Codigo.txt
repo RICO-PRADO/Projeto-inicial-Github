@@ -1,2 +1,6 @@
 Olá meu nome é Ricardo, iniciando na área.
+<<<<<<< HEAD
 Criação de mudanças de branchs
+=======
+Atualizando meu código.
+>>>>>>> b287a50b9798f540a49436f3b14f861cd11c2e62
